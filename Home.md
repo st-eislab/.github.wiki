@@ -17,4 +17,4 @@ Welcome to the EISLab Lab Journal. This wiki tracks our lab’s ongoing academic
 ## 🧩 Contributions
 
 This page is primarily updated by the lab supervisor.  
-If you have suggestions or updates, please send them directly or open an issue in the corresponding GitHub repository.
+If you have suggestions or updates, please send them directly to the supervisor [jobregon@seoultech.ac.kr](mailto:jobregon@seoultech.ac.kr)
