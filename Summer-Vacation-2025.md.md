@@ -2,7 +2,7 @@
 
 ## Seminars
 
-**Time**: Tuesdays in July and August, 2:00 PM
+**Time**: Tuesdays in July and August, 2:00 PM [Link to Seminars respository](https://github.com/st-eislab/knowledge-archive/tree/main/Seminars)
 
 | Date       | Presenter | Topic |
 |------------|-----------|-------|
@@ -34,7 +34,7 @@
 
 ## Study Group
 
-**Time**: Thursdays, 2:00 PM
+**Time**: Thursdays, 2:00 PM [Link to Study Group respository](https://github.com/st-eislab/knowledge-archive/tree/main/GroupStudies)
 
 | Date       | Presenter       | Topic                                      |
 |------------|------------------|--------------------------------------------|
