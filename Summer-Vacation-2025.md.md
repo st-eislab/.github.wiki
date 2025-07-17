@@ -8,13 +8,9 @@
 |------------|-----------|-------|
 | July 1     | Hayat     | Quantization  |
 | July 8     | Echo      | LoRA  |
-| July 15    | Break      |   |
-| July 22    | Hayat     |   |
-| July 29    | Echo      |   |
-| August 5   | Break      |   |
-| August 12  | Hayat     |   |
-| August 19  | Echo      |   |
-| August 26  | Break      |   |
+| July 15    | Break      |  -  |
+| July 22    | Hayat     | Pending  |
+| July 29    | Echo      | LLM Context Extension without Tuning |
 
 ## Goals
 
@@ -42,8 +38,8 @@
 | July 10    | Hayat            | Chapter 2: Working with Text Data          |
 | July 17    | Echo & Hayat     | Chapter 3: Coding Attention Mechanisms     |
 | July 24    | Echo             | Chapter 4: Implementing GPT Model from Scratch |
-| July 31    | TBD              |                                            |
-| August 7   | TBD              |                                            |
-| August 14  | TBD              |                                            |
-| August 21  | TBD              |                                            |
-| August 28  | TBD              |                                            |
+| July 31    | Hayat            | Chapter 5: Pretraining on Unlabeled Data   |
+| August 7   | Break            |         -                                   |
+| August 14  | Break            |         -                                   |
+| August 21  | Hayat            | Chapter 6: Finetuning for text classification |
+| August 21  | Echo             | Chapter 7: Finetuning to follow instructions  |
