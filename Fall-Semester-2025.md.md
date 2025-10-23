@@ -1,5 +1,3 @@
-# Fall Semester 2025
-
 ## Seminars
 
 **Time**: Thursdays 2:00 PM, Frontier Building 612 
