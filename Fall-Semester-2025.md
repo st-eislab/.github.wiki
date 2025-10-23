@@ -2,7 +2,8 @@
 
 ## Seminars
 
-**Time**: Thursdays 2:00 PM, Frontier Building 612 [Link to Seminars respository](https://github.com/st-eislab/knowledge-archive/tree/main/Seminars)
+**Time**: Thursdays 2:00 PM, Frontier Building 612 
+[Link to Seminars respository](https://github.com/st-eislab/knowledge-archive/tree/main/Seminars)
 
 | Date       | Presenter | Topic |
 |------------|-----------|-------|
