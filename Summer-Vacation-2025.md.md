@@ -1,5 +1,3 @@
-# Summer Vacation 2025
-
 ## Seminars
 
 **Time**: Tuesdays in July and August, 2:00 PM [Link to Seminars respository](https://github.com/st-eislab/knowledge-archive/tree/main/Seminars)
