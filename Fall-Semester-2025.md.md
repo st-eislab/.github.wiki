@@ -6,11 +6,13 @@
 | Date       | Presenter | Topic |
 |------------|-----------|-------|
 | October 23     | Hayat     | Graph Transformers DeFi  |
-| October 30     | Echo      |   |
+| October 30     | Echo      | Hybrid RAG for LLM  |
 | November 6     | Raksmey      |    |
 | November 13    | Shikha     |  |
-| November 20    | Tobias      |  |
-| November 27    | Daria      |  |
+| November 20    | (no seminar)      |  |
+| November 27    | Tobias      |  |
+| December 6    | Daria      |  |
+
 
 
 
