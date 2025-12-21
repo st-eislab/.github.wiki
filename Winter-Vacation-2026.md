@@ -1,11 +1,11 @@
 ## Goals
 
 ### Hayat
-[] Thesis, Transfomers GNN for fraud detection in DeFI: 
-  [] Write two chapters (Experiments and Methodology)
-  [] Successfully run experiments supporting claims
-[] Submit DeFi paper
-[] Topik VI! 
+[ ] Thesis, Transfomers GNN for fraud detection in DeFI: 
+  [ ] Write two chapters (Experiments and Methodology)
+  [ ] Successfully run experiments supporting claims
+[ ] Submit DeFi paper
+[ ] Topik VI! 
 
 
 ### Echo
