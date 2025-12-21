@@ -9,7 +9,7 @@
 
 
 ### Echo
-[] Submit LLManuf
+- [] Submit LLManuf
 [] Thesis, Text explanations using RAG: 
   [] Write two chapters (Experiments and Methodology)
   [] Successfully run experiments supporting claims
