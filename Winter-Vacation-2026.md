@@ -5,7 +5,7 @@
   - [ ] Write two chapters (Experiments and Methodology)
   - [ ] Successfully run experiments supporting claims
 - [ ] Submit DeFi paper
-- [ ] Topik VI! 
+- [ ] Topik (6) 
 
 
 ### Echo
@@ -42,19 +42,18 @@
 
 ## Progress Meetings
 
-**Time**: Thursdays in January and February, 2:00 PM 
-**Format**: Individual (even if group project)
-**Duration**: 10–15 minutes per student
-**Rule**: Each student presents their own contribution, even in group work.
-
-10~15 minutes per student. The contents of the progress report are as follows: 
-- Short background of experiment
-- Goal of the experiment
-- DoE (Design of Experiment): Data, parameters, hypotesis, etc. 
-  - Hypothesis: If ___, then ___, because ___.
-- Results of the experiment: Tables, figures, conclusions
-  - Negative results are acceptable. Unclear results are not.
-- ToDo List
+- **Time**: Thursdays in January and February, 2:00 PM 
+- **Format**: Individual (even if group project)
+- **Duration**: 10–15 minutes per student
+- **Rule**: Each student presents their own contribution, even in group work.
+- Contents: 
+  - Short background of experiment
+  - Goal of the experiment
+  - DoE (Design of Experiment): Data, parameters, hypotesis, etc. 
+    - Hypothesis: If ___, then ___, because ___.
+  - Results of the experiment: Tables, figures, conclusions
+    - Negative results are acceptable. Unclear results are not.
+  - ToDo List
 
 ## Study Group
 
