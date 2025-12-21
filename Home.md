@@ -6,6 +6,7 @@ Welcome to the EISLab Lab Journal. This wiki tracks our lab’s ongoing academic
 
 | Period              | Link                                        |
 |---------------------|---------------------------------------------|
+| Winter Vacation 2026 | [Winter Vacation 2026](Winter-Vacation-2026.md) |
 | Fall Semester 2025 | [Fall Semester 2025](Fall-Semester-2025.md) |
 | Summer Vacation 2025 | [Summer Vacation 2025](Summer-Vacation-2025.md) |
 
