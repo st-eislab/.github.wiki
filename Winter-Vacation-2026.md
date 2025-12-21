@@ -9,29 +9,29 @@
 
 
 ### Echo
-- [] Submit LLManuf
-[] Thesis, Text explanations using RAG: 
-  [] Write two chapters (Experiments and Methodology)
-  [] Successfully run experiments supporting claims
-[] Apply to conference
+- [ ] Submit LLManuf
+- [ ] Thesis, Text explanations using RAG: 
+  - [ ] Write two chapters (Experiments and Methodology)
+  - [ ] Successfully run experiments supporting claims
+- [ ] Apply to conference
 
 ### Shikha
-[] Get several online ceritifactions
+- [ ] Get several online ceritifactions
 
 ### Daria
-[] Computer vision course
-[] Computer science course (reinforce)
-[] TOPIK (5)
+- [ ] Computer vision course
+- [ ] Computer science course (reinforce)
+- [ ] TOPIK (5)
 
 ### Raksmey
-[] TOPIK 5?
-[] Publish a paper: concept bottleneck 
-[] International conference: manufacturing
+- [ ] TOPIK 5
+- [ ] Publish a paper: concept bottleneck 
+- [ ] International conference: manufacturing
 
 ### Tobias
-[] Make progress, produce results
-[] Understand project XAI
-[] Practice Korean 
+- [ ] Make progress, produce results
+- [ ] Understand project XAI
+- [ ] Practice Korean 
 
 ## Projects
 
