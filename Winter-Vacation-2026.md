@@ -66,8 +66,8 @@
 ### Format
 Each session consists of two parts separated by a 10 minutes break:
 
-- **1st session (30–40 min)**: Presentation of the theory, clearly explaining and connecting core concepts, notation and important equations
-- **2nd session (30–40 min)**: Practical application of the theory using the code provided in the book, with emphasis on: 
+- **1st session (40–50 min)**: Presentation of the theory, clearly explaining and connecting core concepts, notation and important equations
+- **2nd session (40–50 min)**: Practical application of the theory using the code provided in the book, with emphasis on: 
   - Main implementation components that help understading the theory introduced in the 1st session
   - One application using data
 
