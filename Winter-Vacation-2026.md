@@ -42,18 +42,19 @@
 
 ## Progress Meetings
 
-- **Time**: Thursdays in January and February, 2:00 PM 
-- **Format**: Individual (even if group project)
-- **Duration**: 10–15 minutes per student
+- **Time**: Thursdays in January and February, starting at 2:00 PM 
+- **Format**: Individual
+- **Duration**: 10–15 minutes per student + 10-15 minutes discussion = 30 minutes
 - **Rule**: Each student presents their own contribution, even in group work.
-- Contents: 
+- Usual Contents: 
+  - Report of activities of the week
   - Short background of experiment
   - Goal of the experiment
   - DoE (Design of Experiment): Data, parameters, hypotesis, etc. 
     - Hypothesis: If ___, then ___, because ___.
   - Results of the experiment: Tables, figures, conclusions
     - Negative results are acceptable. Unclear results are not.
-  - ToDo List
+  - ToDo list for next week
 
 ---
 
