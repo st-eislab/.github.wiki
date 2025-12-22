@@ -55,15 +55,17 @@
     - Negative results are acceptable. Unclear results are not.
   - ToDo List
 
+---
+
 ## Study Group
 
 - **Time**: Tuesdays in January and February, 2:00 PM [Link to Study Group respository](https://github.com/st-eislab/knowledge-archive/tree/main/GroupStudies)
 - **Resource**: [Dive into Deep Learning Book](https://d2l.ai/)
 
 ### Format
-Each session consists of two parts:
+Each session consists of two parts separated by a 10 minutes break:
 
-- **1st session (20–25 min)**  
+- **1st session (30–40 min)**  
   Presentation of the theory, clearly explaining and connecting:
   - Core concepts
   - Notation
@@ -75,26 +77,18 @@ Each session consists of two parts:
   - Changing parameters, hyperparameters, input or model structure
   - Observing and analyzing the effects on the output and performance
 
----
-
 ### Presenter Responsibilities 
 
 The assigned presenter for each session is responsible for:
 
 1. **Theory Preparation**: Prepare a concise explanation of the chapter.
-2. **Code Exploration** Select at least one part of the provided code and modify it (e.g., hyperparameters, number of layers, activation functions, learning rate).
+2. **Code Exploration** Select at least one part of the provided code and modify it (e.g., inputs, paramters, hyperparameters, number of layers, activation functions, learning rate, etc.).
    - Briefly explain what was changed and why.
 3. **Discussion Questions**
    - Prepare **2–3 conceptual or analytical questions** related to the chapter.
    - These questions should encourage reasoning (e.g., *why*, *what if*, *under what conditions*).
+   - After 5 minutes of individual thinking, students will discuss and answer the prepared questions.
 
-### Participant Deliverable (All Students)
-
-- All participants must **answer the discussion questions by hand on paper** during or immediately after the study group.
-- The handwritten answers must be **submitted to the advisor at the end of the session**.
-- Answers do not need to be long or perfect; clarity of reasoning is more important than correctness.
-
----
 
 | Date       | Presenter       | Topic                                      |
 |------------|------------------|--------------------------------------------|
