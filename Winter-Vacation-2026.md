@@ -57,7 +57,44 @@
 
 ## Study Group
 
-**Time**: Tuesdays in January and February, 2:00 PM [Link to Study Group respository](https://github.com/st-eislab/knowledge-archive/tree/main/GroupStudies)
+- **Time**: Tuesdays in January and February, 2:00 PM [Link to Study Group respository](https://github.com/st-eislab/knowledge-archive/tree/main/GroupStudies)
+- **Resource**: [Dive into Deep Learning Book](https://d2l.ai/)
+
+### Format
+Each session consists of two parts:
+
+- **1st session (20–25 min)**  
+  Presentation of the theory, clearly explaining and connecting:
+  - Core concepts
+  - Notation
+  - Important equations
+
+- **2nd session (30–40 min)**  
+  Practical application of the theory using the code provided in the book, with emphasis on:
+  - Main implementation components
+  - Changing parameters, hyperparameters, input or model structure
+  - Observing and analyzing the effects on the output and performance
+
+---
+
+### Presenter Responsibilities 
+
+The assigned presenter for each session is responsible for:
+
+1. **Theory Preparation**: Prepare a concise explanation of the chapter.
+2. **Code Exploration** Select at least one part of the provided code and modify it (e.g., hyperparameters, number of layers, activation functions, learning rate).
+   - Briefly explain what was changed and why.
+3. **Discussion Questions**
+   - Prepare **2–3 conceptual or analytical questions** related to the chapter.
+   - These questions should encourage reasoning (e.g., *why*, *what if*, *under what conditions*).
+
+### Participant Deliverable (All Students)
+
+- All participants must **answer the discussion questions by hand on paper** during or immediately after the study group.
+- The handwritten answers must be **submitted to the advisor at the end of the session**.
+- Answers do not need to be long or perfect; clarity of reasoning is more important than correctness.
+
+---
 
 | Date       | Presenter       | Topic                                      |
 |------------|------------------|--------------------------------------------|
