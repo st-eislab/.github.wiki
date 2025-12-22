@@ -65,17 +65,10 @@
 ### Format
 Each session consists of two parts separated by a 10 minutes break:
 
-- **1st session (30–40 min)**  
-  Presentation of the theory, clearly explaining and connecting:
-  - Core concepts
-  - Notation
-  - Important equations
-
-- **2nd session (30–40 min)**  
-  Practical application of the theory using the code provided in the book, with emphasis on:
-  - Main implementation components
-  - Changing parameters, hyperparameters, input or model structure
-  - Observing and analyzing the effects on the output and performance
+- **1st session (30–40 min)**: Presentation of the theory, clearly explaining and connecting core concepts, notation and important equations
+- **2nd session (30–40 min)**: Practical application of the theory using the code provided in the book, with emphasis on: 
+  - Main implementation components that help understading the theory introduced in the 1st session
+  - One application using data
 
 ### Presenter Responsibilities 
 
@@ -85,7 +78,7 @@ The assigned presenter for each session is responsible for:
 2. **Code Exploration** Select at least one part of the provided code and modify it (e.g., inputs, paramters, hyperparameters, number of layers, activation functions, learning rate, etc.).
    - Briefly explain what was changed and why.
 3. **Discussion Questions**
-   - Prepare **2–3 conceptual or analytical questions** related to the chapter.
+   - Prepare **1–2 conceptual or analytical questions** related to the chapter.
    - These questions should encourage reasoning (e.g., *why*, *what if*, *under what conditions*).
    - After 5 minutes of individual thinking, students will discuss and answer the prepared questions.
 
@@ -95,7 +88,8 @@ The assigned presenter for each session is responsible for:
 | January 6     | TBD             | Chapter 3: Linear Neural Networks for Regression      |
 | January 13    | TBD             | Chapter 4: Linear Neural Networks for Classification    |
 | January 20    | TBD             | Chapter 5: Multilayer Perceptrons     |
-| January 27    | TBD             | Chapter 7: Convolutional Neural Networks |
-| Februrary 3    | TBD             | Chapter 9: Recurrent Neural Networks   |
+| January 27    | TBD             | Chapter 7 and 8: Convolutional Neural Networks* |
+| Februrary 3    | TBD             | Chapter 9 and 10: Recurrent Neural Networks*   |
 | Februrary 10   | TBD             |  Chapter 17: Reinforcement Learning       |
 
+*Chapter 8 and Chapter 10 are about Modern CNN and RNN. For this chapters, introducing the characteristics, differences, and novelty of two or three main architectures is enough.
