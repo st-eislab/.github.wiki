@@ -88,8 +88,8 @@ The assigned presenter for each session is responsible for:
 |------------|------------------|--------------------------------------------|
 | January 6     | Daria             | Chapter 3: Linear Neural Networks for Regression      |
 | January 13    | Tobias             | Chapter 4: Linear Neural Networks for Classification    |
-| January 20    | Shikha             | Chapter 5: Multilayer Perceptrons     |
-| January 27    | Echo             | Chapter 7 and 8: Convolutional Neural Networks* |
+| January 20    | Echo ~~Shikha~~             | Chapter 5: Multilayer Perceptrons     |
+| January 27    | Shikha ~~Echo~~             | Chapter 7 and 8: Convolutional Neural Networks* |
 | Februrary 3    | Raksmey             | Chapter 9 and 10: Recurrent Neural Networks*   |
 | Februrary 10   | Hayat             |  Chapter 17: Reinforcement Learning       |
 
